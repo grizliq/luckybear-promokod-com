@@ -1,0 +1,41 @@
+body.lb-guide {
+  --bg:#f1f5fb; --bg2:#fff; --tx:#10213b; --mt:#405772; --ac:#fff;
+  background:var(--bg); color:var(--tx);
+}
+.lb-guide .disc { background:#e5edf8; color:#405772; border-color:#cddced; padding-inline:12px; }
+.lb-guide .top { background:#091829; color:white; }
+.lb-guide .top .logo { color:white; }
+.lb-guide .top__in { min-height:66px; height:auto; }
+.lb-guide a:not(.logo):not(.btn):not(.nav a) { color:#14569e; }
+.lb-guide .crumbs { margin:22px 0 12px; }
+.lb-guide .brand-intro { display:grid; grid-template-columns:minmax(0,1fr) clamp(120px,24vw,260px); gap:24px; align-items:center; }
+.lb-guide .brand-intro img { display:block; width:100%; height:auto; max-width:192px; margin:auto; }
+.lb-guide .brand-intro .page-h1 { font-size:clamp(29px,4.2vw,58px); margin:0 0 14px; }
+.lb-guide .brand-intro .page-lead { max-width:54ch; }
+.lb-guide .guide-toc { display:flex; flex-wrap:wrap; gap:9px; margin:0 0 30px; }
+.lb-guide .guide-toc a { background:white; border:1px solid #c6d9ee; border-radius:9px; padding:7px 12px; font-size:14px; font-weight:700; text-decoration:none; }
+.lb-guide .guide-toc a:hover { border-color:#1766c1; }
+.lb-guide .guide-body { max-width:800px; }
+.lb-guide .guide-body section { padding-bottom:22px; }
+.lb-guide .guide-body h2 { font-size:clamp(20px,3vw,30px); line-height:1.2; margin:0 0 12px; }
+.lb-guide .guide-body p { margin:0 0 12px; }
+.lb-guide .guide-body details { padding:12px 0; border-top:1px solid #cad9eb; }
+.lb-guide .guide-body summary { cursor:pointer; font-weight:700; }
+.lb-guide .guide-body details p { margin:8px 0 0; }
+.lb-guide .foot { color:#213b58; border-top:1px solid #cddced; background:#e5eef9; }
+.lb-guide .foot a:not(.logo) { color:#154e8a; }
+.lb-guide .foot .logo { color:#10213b; }
+.lb-guide .btn--line { border-color:#9eb8d7; color:#164a82; background:#fff; }
+.lb-modern .promo-guide-links {
+  display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:20px auto 26px;
+}
+.lb-modern .promo-guide-links a {
+  display:flex; align-items:center; min-height:52px; border-radius:12px; padding:8px 14px;
+  color:#164a82; background:#edf5ff; border:1px solid #bfd2e9; font-weight:750; text-decoration:none;
+}
+.lb-modern .promo-guide-links a:hover { border-color:#1766c1; }
+@media(max-width:640px) {
+  .lb-guide .brand-intro { grid-template-columns:1fr; gap:12px; }
+  .lb-guide .brand-intro img { width:80px; margin:0; grid-row:1; }
+  .lb-modern .promo-guide-links { grid-template-columns:1fr; gap:7px; }
+}
